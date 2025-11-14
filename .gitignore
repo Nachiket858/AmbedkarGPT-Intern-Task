@@ -1,0 +1,43 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+
+# ChromaDB storage
+chroma_db/
+*.db
+*.sqlite
+*.bin
+
+# HuggingFace cached models
+~/.cache/huggingface/
+huggingface/
+cache/
+models/
+*.pth
+*.pt
+
+# Ollama cache (optional but recommended)
+~/.ollama/
+
+# MacOS
+.DS_Store
+
+# Logs
+*.log
+
+# Generated files
+*.tmp
+*.bak
+chroma_store
